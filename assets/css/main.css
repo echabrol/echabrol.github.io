@@ -98,7 +98,7 @@ input, select, textarea {
 	}
 
 	body {
-		background: #312450;
+		background: #111d32;
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
@@ -3022,7 +3022,7 @@ input, select, textarea {
 				-webkit-transition: opacity 1s ease;
 				-ms-transition: opacity 1s ease;
 				transition: opacity 1s ease;
-				background: rgba(49, 36, 80, 0.9);
+				background: rgba(17, 29, 50, 0.85);
 				content: '';
 				display: block;
 				height: 100%;
@@ -3900,11 +3900,16 @@ input, select, textarea {
 
 	#intro {
 		background-attachment: fixed;
-		background-image: linear-gradient(rgba(11, 27, 58, 0.45), rgba(49, 36, 80, 0.45)), url("../../images/Neowise.jpg");
+		background-image: linear-gradient(rgba(11, 27, 58, 0.45), rgba(17, 29, 50, 0.45)), url("../../images/Neowise.jpg");
 		background-position: center;
 		background-repeat: no-repeat;
 		background-size: cover;
 	}
+
+		#intro ul.actions {
+			flex-wrap: wrap;
+			row-gap: 0.75em;
+		}
 
 		#intro p {
 			font-size: 1.25em;
