@@ -3012,6 +3012,12 @@ input, select, textarea {
 			width: 25em;
 		}
 
+		.spotlights > section:not(:first-child) > .image {
+			background-color: #142843;
+			background-size: contain;
+			background-repeat: no-repeat;
+		}
+
 			.spotlights > section > .image img {
 				border-radius: 0;
 				display: block;
@@ -3022,7 +3028,7 @@ input, select, textarea {
 				-webkit-transition: opacity 1s ease;
 				-ms-transition: opacity 1s ease;
 				transition: opacity 1s ease;
-				background: rgba(17, 29, 50, 0.85);
+				background: rgba(21, 40, 67, 0.85);
 				content: '';
 				display: block;
 				height: 100%;
